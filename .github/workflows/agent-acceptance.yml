@@ -18,6 +18,6 @@ jobs:
         run: git fetch --no-tags origin "${{ github.event.pull_request.base.sha }}"
       # The action lives in the tool repository and is pinned by commit SHA
       # (supply-chain baseline; floating tags are disabled on purpose).
-      - uses: KlldYKG/agent-acceptance/action@f26b09564fbd374f084d4fd6d52880894fb01d9e # v1.0.1 + post_comment diagnostics
+      - uses: KlldYKG/agent-acceptance/action@9539685f57dba321acca84effb645d878ca07b61 # v1.0.1 + comment PATCH URL fix
         with:
           github-token: ${{ github.token }}
