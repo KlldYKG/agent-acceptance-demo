@@ -37,7 +37,7 @@ jobs:
     steps:
       # Action code: served from the tool repo, pinned to the v1.0.1 release SHA.
       - name: Evaluate test evidence
-        uses: KlldYKG/agent-acceptance/action@e52f320856dbf58f07bad65af47f547217dfbe4d
+        uses: KlldYKG/agent-acceptance/action@f26b09564fbd374f084d4fd6d52880894fb01d9e
         with:
           github-token: ${{ github.token }}
           # test-dirs: tests          # comma-separated, defaults to "tests"
@@ -45,7 +45,7 @@ jobs:
           # gate: false               # report-only. Never set true without a team decision.
 ```
 
-Pilot pin: `e52f320` (tool repo release `v1.0.1` + CLI invocation fix). Pinning to a SHA means
+Pilot pin: `f26b0956` (v1.0.1 + CLI invocation fix + comment diagnostics). Pinning to a SHA means
 the tool's code **cannot change under you** — updates happen only when you edit
 the pin. We will announce every new pin in advance; you are never auto-upgraded.
 
